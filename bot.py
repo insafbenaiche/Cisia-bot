@@ -5,8 +5,6 @@ from bs4 import BeautifulSoup
 # ===== YOUR SETTINGS =====
 PAGES = {
     "CEnT-S": "https://testcisia.it/calendario.php?tolc=cents&l=gb&lingua=inglese",
-    "TOLC-I": "https://testcisia.it/calendario.php?tolc=ingegneria&l=gb",
-    "TOLC-E": "https://testcisia.it/calendario.php?tolc=economia&l=gb",
 }
 FORMATS = ["CENT@HOME", "TOLC@CASA"]   # [] = all formats, including test centres
 # =========================
